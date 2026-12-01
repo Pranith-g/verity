@@ -11,6 +11,13 @@ It has two parts:
 - **Web app** (`frontend/`, React + TypeScript): a live benchmark page, a workbench for your
   own studies, and three real-world applications (air quality, traffic flow, weather).
 
+## Community and contributing
+
+This project is available under the [MIT License](LICENSE). Please read the
+[contribution guide](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) before opening a
+pull request. Planned work is tracked in the [roadmap](ROADMAP.md), and
+[good first issues](docs/good-first-issues.md) are scoped for new contributors.
+
 ## How it works
 
 1. **Hunt on the stand-in.** After every batch the service fits a smooth surface through the runs

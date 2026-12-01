@@ -1,0 +1,33 @@
+name: Task
+description: Create a well-scoped implementation, documentation, test, or maintenance task.
+title: "task: "
+labels: ["help wanted"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Describe the user-visible or maintainability result.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Name the likely files or areas, plus explicit non-goals.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Add a checklist of concrete, testable conditions.
+    validations:
+      required: true
+  - type: dropdown
+    id: contributor_friendly
+    attributes:
+      label: Suitable for a new contributor?
+      options:
+        - "Yes — apply the good first issue label"
+        - "No"
